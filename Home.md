@@ -7,6 +7,8 @@ Welcome to the RandomCoords plugin, here you will fin all the information you ne
 Simple, its a random coordinate generator. An example, when a player types /rc or uses a sign, They will be teleported to a random location. The bounds for this can be easily set through the config. For more information, see the rest of the pages.
 
 ### Pages
+***
+
 [Config File Wiki](https://github.com/jolbol1/RandomCoords/wiki/Configuration-File)
 
 [Commands](https://github.com/jolbol1/RandomCoords/wiki/Commands)
