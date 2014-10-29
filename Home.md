@@ -1,0 +1,9 @@
+![Logo](http://i.imgur.com/YWUomJK.png)
+***
+# Wiki
+Welcome to the RandomCoords plugin, here you will fin all the information you need on how to use my plugin. Such as the configuration, commands, permissions, and usage.
+
+### What is my plugin?
+Simple, its a random coordinate generator. An example, when a player types /rc or uses a sign, They will be teleported to a random location. The bounds for this can be easily set through the config. For more information, see the rest of the pages.
+
+### Pages
