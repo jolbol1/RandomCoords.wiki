@@ -13,3 +13,5 @@ Simple, its a random coordinate generator. An example, when a player types /rc o
 
 
 [Permissions](https://github.com/jolbol1/RandomCoords/wiki/Permissions)
+
+[Signs](https://github.com/jolbol1/RandomCoords/wiki/Signs)
