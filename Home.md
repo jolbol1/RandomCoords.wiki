@@ -10,3 +10,6 @@ Simple, its a random coordinate generator. An example, when a player types /rc o
 [Config File Wiki](https://github.com/jolbol1/RandomCoords/wiki/Configuration-File)
 
 [Commands](https://github.com/jolbol1/RandomCoords/wiki/Commands)
+
+
+[Permissions](https://github.com/jolbol1/RandomCoords/wiki/Permissions)
