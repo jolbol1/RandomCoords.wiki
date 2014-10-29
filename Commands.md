@@ -1,0 +1,17 @@
+![](http://i.imgur.com/YWUomJK.png)
+***
+# Commands & Usage
+Here I will show you all the commands and how to use them / what they do.
+
+**/RC**
+This is the basic command. This will teleport the user to a RandomCoordinate.
+
+**/RC (PlayerName)**
+This is more useful for admins. This command will teleport the player that you specify to a random coordinate. E.G /rc jolbol1 - This would teleport jolbol1 to a random coordinate.
+
+**/RC Help**
+This sends the player the help message. Shows them all of the commands, and usage.
+
+**/RC reload**
+This reloads the configuration file, Allows changes to be made within the plugin, without reloading the server.
+
