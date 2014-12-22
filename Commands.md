@@ -15,3 +15,9 @@ This sends the player the help message. Shows them all of the commands, and usag
 **/RC reload**
 This reloads the configuration file, Allows changes to be made within the plugin, without reloading the server.
 
+**/RC portal create {Name}**
+Creates a portal using world edit with defined name.
+
+**/RC portal delete {Name}**
+Deletes a created portal with {Name}
+
