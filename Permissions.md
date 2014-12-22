@@ -22,4 +22,13 @@ This allows the player to bypass the Cooldown and TimeBeforeTeleport, Meaning th
 
 **random.reload**
 This allows the player to use the command /RC reload. This means they can reload the config.
+
+**random.portalcreate**
+Gives player permission to create portals.
+
+**random.portaldelete**
+If player has this permission, they can delete portals.
+
+**random.limitbypass**
+If player has this permission, and limiter is on, they won't have a cap on usage.
  
