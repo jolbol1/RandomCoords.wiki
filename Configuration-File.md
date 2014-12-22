@@ -24,3 +24,27 @@ Default false. If you own a factions server, then set this to true if you don't 
 
 **OnJoin**
 Default false. If this is enabled, Then when a player joins your server for the first ever time, they will start in a random coordinate.
+
+**Limiter**
+Default false. When set to true, Players will only be able to use the /rc command the configured number of times
+
+**Limit**
+Default 5. This is the number of times that the /rc command can be used, when limiter is set to true.
+
+**GriefPrevention**
+Default false. When set to true, players won't be able to be randomly teleported into claimed regions
+
+**WorldBorder**
+Default false. When set to true, Players won't be randomly teleported outside of the WorldBorder (Using WorldBorder plugin)
+
+**PlaySound**
+Default true. When set to true, on random teleport, players will hear the configured sound.
+
+**Sound**
+This is where you set the sound that plays when above is true. Make sure sound is from this list [Click Here for List](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Sound.html#line.11)
+
+**PlayEffect**
+Default true. When set to true, player will see configured effect when randomly teleporting. 
+
+**Effect**
+This is where you configure the effect to be done, when above is set to true. Make sure effect is from this list [Click Here for List](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Effect.html#line.13)
