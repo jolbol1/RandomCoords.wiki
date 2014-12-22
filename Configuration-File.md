@@ -48,3 +48,9 @@ Default true. When set to true, player will see configured effect when randomly 
 
 **Effect**
 This is where you configure the effect to be done, when above is set to true. Make sure effect is from this list [Click Here for List](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Effect.html#line.13)
+
+**SafeTeleport**
+Default true. When set to true, when a player teleport, if they take damage, they will go back to spawn.
+
+**BufferZone**
+Default 5. This is the minimum number of blocks away that a player can spawn from either a faction or GP claim.
