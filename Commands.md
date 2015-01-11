@@ -15,6 +15,12 @@ This sends the player the help message. Shows them all of the commands, and usag
 **/RC reload**
 This reloads the configuration file, Allows changes to be made within the plugin, without reloading the server.
 
+**/RC define**
+Creates a predefined location at the players location.
+
+**/RC undefine {NumberLocation}**
+Deletes a predefined location with number {NumberLocation}
+
 **/RC portal create {Name}**
 Creates a portal using world edit with defined name.
 
