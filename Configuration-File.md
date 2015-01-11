@@ -54,3 +54,12 @@ Default true. When set to true, when a player teleport, if they take damage, the
 
 **BufferZone**
 Default 5. This is the minimum number of blocks away that a player can spawn from either a faction or GP claim.
+
+**WorldGuard**
+Default true. If true, Regions listed below are exempt.
+
+**Regions**
+A list of the regions players are exempt from teleporting to.
+
+**PreDefinedOnly**
+When true, Players only teleport to a random preDefined location set with commands. See predefined page.
