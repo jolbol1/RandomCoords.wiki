@@ -19,3 +19,5 @@ Simple, its a random coordinate generator. An example, when a player types /rc o
 [Signs](https://github.com/jolbol1/RandomCoords/wiki/Signs)
 
 [Portals](https://github.com/jolbol1/RandomCoords/wiki/Portals)
+
+[PreDefined](https://github.com/jolbol1/RandomCoords/wiki/PreDefined)
