@@ -31,4 +31,7 @@ If player has this permission, they can delete portals.
 
 **random.limitbypass**
 If player has this permission, and limiter is on, they won't have a cap on usage.
+
+**random.predefine**
+If player has this permission they can use command /rc define and /rc undefined {NumberLocation} (See predefined page for more info)
  
