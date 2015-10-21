@@ -21,3 +21,5 @@ Simple, a random coordinate generator. An example, when a player types /RC, uses
 [Portals](https://github.com/jolbol1/RandomCoords/wiki/Portals)
 
 [PreDefined](https://github.com/jolbol1/RandomCoords/wiki/PreDefined)
+
+[Prices](https://github.com/jolbol1/RandomCoords/wiki/Prices.yml)
