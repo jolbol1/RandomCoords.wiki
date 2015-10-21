@@ -50,7 +50,7 @@ Default false. When activated players won't be able to be randomly teleported in
 Default false. When set to true, Players won't be randomly teleported outside of the WorldBorder (Using WorldBorder plugin)
 
 **WorldGuard:**
-When true, Players only randomly teleport within listed regions.
+When true, Players won't be randomly teleported into claimed land.
 
 **BufferZone:**
 Default 30. The distance from a claimed area a player is allowed to spawn.
