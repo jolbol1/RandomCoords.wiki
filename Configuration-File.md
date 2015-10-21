@@ -25,7 +25,7 @@ Default false. This makes it so the above values apply to sign usage. For exampl
 **OnJoin**
 Default false. If this is enabled, Then when a player joins your server for the first ever time, they will start in a random coordinate.
 
-**SafeTeleport:*
+**SafeTeleport:**
 Default true. When activated, If the player suffocates within the seconds set by SuffocationInvul, They will be teleported to the surface, And damage taken away.
 
 **Limiter:**
