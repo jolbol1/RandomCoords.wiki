@@ -85,8 +85,4 @@ When true, Plugin will grab the latest build of the plugin on restart. (Major bu
 **DevJoinMessage:**
 When true, When I join your server it will notify the server that I'm the developer.
 
-**CommandPrice:**
-When true, Players will be charged for using the /RC command (Requires Vault).
-
-**CommandFee:**
-The price or using the command.
+**For Price Settings, Use Prices.yml Instead.**
