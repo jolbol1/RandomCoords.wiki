@@ -24,7 +24,10 @@ Permission node allowing creation of RC sign.
 Permission node allowing creation and deleting of portals.
 
 **Random.Bypass** 
-Permission node to stop /RC all teleporting you.
+Permission node to bypass /RC command waiting time.
+
+**Random.allexempt**
+Permission node to not be teleported when /RC all is used.
 
 **Random.Reload**
 Permission node to allow reloading of the config files.
