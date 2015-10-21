@@ -14,6 +14,9 @@ Permission node for using the /RC player {Name} command.
 **Random.All**
 Permission node for using /RC All.
 
+**Random.PortalUse**
+Permission node for using a RC portal.
+
 **Random.PreDefine** 
 Permission node for both creating and deleting PreDefined locations.
 
