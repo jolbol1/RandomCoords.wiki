@@ -1,4 +1,4 @@
-![Logo](http://i.imgur.com/YWUomJK.png)
+![](http://i.imgur.com/zIEh7e6.png)
 ***
 # Signs
 
