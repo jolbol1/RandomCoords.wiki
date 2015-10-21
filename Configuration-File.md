@@ -62,7 +62,7 @@ When true, Players when using RC will be sent to a random but configured area. (
 When true, The BufferZone will also be applied to players on the server meaning you can't randomly teleport near them.
 
 **Regions:**
-The list of regions that players are only allowed to be within.
+The list of regions that players can't be teleported into (To limit all regions use allRegions in the list.)
 
 **WorldsExempt:**
 List of worlds that players can't use RandomCoords within.
