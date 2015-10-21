@@ -2,36 +2,32 @@
 ***
 # Permissions
 
-**random.teleport**
-This allows the player to use the command /RC. Cooldown and TimeBeforeTeleport apply to this.
+**Random.Teleport**
+Permission node for using the /RC command.
 
-**random.others**
-This allows the player to use the command /RC {player}. Allowing them to teleport other players randomly.
+**Random.Sign**
+Permission node allowing players to use RC signs.
+
+**Random.Others** 
+Permission node for using the /RC player {Name} command.
+
+**Random.All**
+Permission node for using /RC All.
+
+**Random.PreDefine** 
+Permission node for both creating and deleting PreDefined locations.
+
+**Random.CreateSign**
+Permission node allowing creation of RC sign.
+
+**Random.PortalCreate**
+Permission node allowing creation and deleting of portals.
+
+**Random.Bypass** 
+Permission node to stop /RC all teleporting you.
+
+**Random.Reload**
+Permission node to allow reloading of the config files.
 
 
-**random.createsign**
-This allows the player to create a RandomCoords sign. If player does not have this permission, the sign will break when they try to make it.
-
-
-**random.sign**
-This allows the player to use the RandomCoords sign.
-
-**random.bypass**
-This allows the player to bypass the Cooldown and TimeBeforeTeleport, Meaning they will teleport to a random location straight away.
-
-
-**random.reload**
-This allows the player to use the command /RC reload. This means they can reload the config.
-
-**random.portalcreate**
-Gives player permission to create portals.
-
-**random.portaldelete**
-If player has this permission, they can delete portals.
-
-**random.limitbypass**
-If player has this permission, and limiter is on, they won't have a cap on usage.
-
-**random.predefine**
-If player has this permission they can use command /rc define and /rc undefined {NumberLocation} (See predefined page for more info)
  
