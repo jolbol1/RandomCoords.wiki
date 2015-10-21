@@ -1,4 +1,4 @@
-![Logo](https://proxy.spigotmc.org/10d84ead335c9df99c466ed2e9589f0d5d47b958?url=http%3A%2F%2Fi.imgur.com%2FtKxkyts.png%3F1)
+![Logo](http://i.imgur.com/zIEh7e6.png?1)
 ***
 # Wiki
 Welcome to the RandomCoords plugin, here you will fin all the information you need on how to use my plugin. Such as the configuration, commands, permissions, and usage.
