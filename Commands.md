@@ -3,7 +3,7 @@
 # Commands & Usage
 Here I will show you all the commands and how to use them / what they do.
 
-**/RC **
+**/RC**
 This is the basic command. This will teleport the user to a RandomCoordinate.
 
 **/RC Player {Name} **
