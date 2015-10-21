@@ -14,4 +14,4 @@ Now when they do /RC they will be teleported to one of these random locations.
 
 ## Commands:
 - /rc define - Create the location
-- /rc undefine {NumberLocation} - Delete on of the locations.
+- /rc undefine {NumberLocation} - Deletes PreDefined area {NumberLocation}.
