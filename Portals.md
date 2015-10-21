@@ -15,4 +15,4 @@ That's all, You should now have a functioning portal.
 To delete a portal, do /rc portal delete {Name}
 
 
-*RC portals only support cuboid selections AKA the default wand.
+*RC portals only supports cuboid selections AKA the default wand.
