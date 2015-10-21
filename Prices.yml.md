@@ -1,3 +1,6 @@
+![](http://i.imgur.com/zIEh7e6.png)
+***
+
 # Prices.YML File
 
 **Command:**
