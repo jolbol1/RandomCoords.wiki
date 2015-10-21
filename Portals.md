@@ -1,17 +1,16 @@
 ![](https://camo.githubusercontent.com/02ce004c57de038646649992a84fb670446aa446/687474703a2f2f692e696d6775722e636f6d2f5957556f6d4a4b2e706e67)
 
 ### Portals 
-To create portals, You need to have WorldEdit installed on your server for the initial setup
-
+To create portals, You **MUST** have WorldEdit installed on your server.
 ## How to create portals
 
-First, use the wand to select a cuboid* region
-Then, do /rc portal create {name} 
-The name can be anything you want
+1. Select a cuboid region using the WorldEdit wand.
+2. Use the command /RC portal create {Name} - replacing {Name} with whatever you want the portal to be called.
+3. That's it, Portal creation is now done.
 
 Thats all, You should now have a functioning portal.
 
-To delete a portal, do /rc portal delete {name}
+To delete a portal, do /rc portal delete {Name}
 
 
 *RC portals only support cuboid selections AKA the default wand.
