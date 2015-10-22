@@ -32,6 +32,9 @@ Permission node to bypass /RC command waiting time.
 **Random.allexempt**
 Permission node to not be teleported when /RC all is used.
 
+**Random.LimitBypass** 
+Permission node to give players to bypass the limiter (If on in config).
+
 **Random.Reload**
 Permission node to allow reloading of the config files.
 
