@@ -7,7 +7,7 @@ To create portals, You **MUST** have WorldEdit installed on your server.
 
 **1.** Select a cuboid region using the WorldEdit wand (RC only supports Cuboid regions).
 
-**2.** Use the command /RC portal create {Name} - replacing {Name} with whatever you want the portal to be called.
+**2.** Use the command /RC portal create {Name} {World} - replacing {Name} with whatever you want the portal to be called and {World} if you'd like the portal to use another world.
 
 **3.** That's it, Portal creation is now done.
 
